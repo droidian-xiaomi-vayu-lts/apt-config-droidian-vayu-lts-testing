@@ -1,0 +1,2 @@
+/usr/share/apt-config-droidian-vayu-lts/sources.list.d/droidian-vayu-lts-testing.sources /etc/apt/sources.list.d/droidian-vayu-lts-testing.sources
+/usr/share/apt-config-droidian-vayu-lts/preferences.d/10-droidian-vayu-lts-testing /etc/apt/preferences.d/10-droidian-vayu-lts-testing

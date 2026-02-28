@@ -1,0 +1,16 @@
+Source: apt-config-droidian-vayu-lts-testing
+Maintainer: berbascum <berbascum@ticv.cat>
+Section: misc
+Priority: optional
+Build-Depends: debhelper (>= 10),
+               debhelper-compat (= 13),
+Standards-Version: 4.5.0.3
+
+Package: apt-config-droidian-vayu-lts-testing
+Architecture: all
+Pre-Depends: apt,
+Depends: ${misc:Depends},
+         ca-certificates,
+         apt-keyrings-droidian-vayu-lts,
+Description: APT testing configs for the Droidian Unofficial Xiaomi POCO X3 Pro (vayu) - LTS port
+
