@@ -1,0 +1,8 @@
+debian/.debhelper/
+debian/debhelper-build-stamp
+debian/files
+bdm-script-spl-build-debian-package.sh
+bdm_build-debian-package.log
+debian/apt-config-droidian-vayu-lts-testing.substvars
+debian/apt-config-droidian-vayu-lts-testing/
+out-apt-config-droidian-vayu-lts-testing
